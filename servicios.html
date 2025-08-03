@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios | [Tu Dealer]</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Orbitron', sans-serif;
+      background-color: #0a0a0a;
+      color: #fff;
+    }
+
+    header {
+      background: url('https://images.unsplash.com/photo-1511396274080-09fb3fbb6ec3') no-repeat center center/cover;
+      height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      font-size: 4em;
+      margin: 0;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    header p {
+      font-size: 1.4em;
+      margin-top: 10px;
+      text-shadow: 1px 1px 3px black;
+    }
+
+    .section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section h2 {
+      color: #ff2c2c;
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .service-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-top: 40px;
+      justify-content: center;
+    }
+
+    .card {
+      background-color: #1a1a1a;
+      border-radius: 12px;
+      overflow: hidden;
+      max-width: 350px;
+      box-shadow: 0 4px 20px rgba(255, 44, 44, 0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      color: #ff3c3c;
+      margin-top: 0;
+    }
+
+    .card-content p {
+      line-height: 1.6;
+      font-size: 0.95em;
+    }
+
+    footer {
+      background-color: #111;
+      text-align: center;
+      padding: 40px 20px;
+      color: #888;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Servicios Premium</h1>
+    <p>Potencia, estilo y experiencia al máximo nivel</p>
+  </header>
+
+  <section class="section">
+    <h2>Nuestros Servicios</h2>
+    <div class="service-box">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1616587227254-f7ee6be35792" alt="Venta de autos" />
+        <div class="card-content">
+          <h3>Venta de Autos Deportivos</h3>
+          <p>Modelos exclusivos como Ferrari, Lamborghini, Porsche y más. Nuevos y semi-nuevos listos para llevarte al límite.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1605559424843-6e5f1d0a3b6b" alt="Mantenimiento" />
+        <div class="card-content">
+          <h3>Mantenimiento y Reparación</h3>
+          <p>Revisiones especializadas con técnicos certificados. Repuestos originales y tecnología de diagnóstico avanzada.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1583267748616-b2b6603e11d2" alt="Financiamiento" />
+        <div class="card-content">
+          <h3>Financiamiento a Medida</h3>
+          <p>Planes flexibles, aprobación rápida y leasing corporativo. Haz realidad tu sueño sin complicaciones.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1581888227599-bf03dba2eebd" alt="Seguros" />
+        <div class="card-content">
+          <h3>Seguros para Autos de Lujo</h3>
+          <p>Protección total, cobertura internacional, asistencia 24/7 y asesoría personalizada con aseguradoras premium.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be" alt="Entrega VIP" />
+        <div class="card-content">
+          <h3>Entrega VIP a Domicilio</h3>
+          <p>Transporte cerrado, seguro y rastreado. Te llevamos tu deportivo donde estés, con máxima discreción.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="Prueba de manejo" />
+        <div class="card-content">
+          <h3>Prueba de Manejo</h3>
+          <p>Agéndala en pista o ciudad. Vive la experiencia antes de decidir. Acompañamiento de expertos en alto rendimiento.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1634185991388-137d67079f1c" alt="Detailing y personalización" />
+        <div class="card-content">
+          <h3>Detailing y Personalización</h3>
+          <p>Vinilos, pintura personalizada, interiores en cuero, luces LED, rines únicos y más. Tu auto, tu estilo.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2025 [Tu Dealer] | Todos los derechos reservados. Diseño y velocidad en cada curva.
+  </footer>
+
+</body>
+</html>
